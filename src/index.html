@@ -84,6 +84,7 @@
             </p>
             <div class="flex flex-wrap gap-4 text-xs font-semibold tracking-wider uppercase text-gray-400">
                 <div class="flex items-center gap-1.5 bg-gray-900/60 border border-gray-800 px-3 py-2 rounded-lg"><i data-lucide="zap" class="w-4 h-4 text-yellow-500"></i> 20K-Session Load-Test Harness</div>
+                <div class="flex items-center gap-1.5 bg-gray-900/60 border border-gray-800 px-3 py-2 rounded-lg"><i data-lucide="video" class="w-4 h-4 text-red-400"></i> Video Freezes 70% ➔ ~0%</div>
                 <div class="flex items-center gap-1.5 bg-gray-900/60 border border-gray-800 px-3 py-2 rounded-lg"><i data-lucide="trending-down" class="w-4 h-4 text-emerald-500"></i> Latency 30s ➔ &lt;2s (93%)</div>
                 <div class="flex items-center gap-1.5 bg-gray-900/60 border border-gray-800 px-3 py-2 rounded-lg"><i data-lucide="cpu" class="w-4 h-4 text-purple-500"></i> Client-Side Edge AI Inference</div>
                 <div class="flex items-center gap-1.5 bg-gray-900/60 border border-gray-800 px-3 py-2 rounded-lg"><i data-lucide="git-merge" class="w-4 h-4 text-blue-400"></i> 12 Merged LiveKit PRs</div>
@@ -228,12 +229,14 @@
                     <span class="text-xs px-3 py-1 rounded-full bg-gray-800/80 text-gray-400 font-medium border border-gray-700/50 uppercase tracking-wide">Nov 2024 – Present</span>
                 </div>
                 <ul class="space-y-3 text-sm text-gray-400 list-none pl-0">
-                    <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> WebRTC Infrastructure &amp; Media Networking: Optimized WebRTC peer connection usage in the proctor monitoring interface, reusing existing connections across tile and detail views to cut renegotiation, signaling and ICE overhead across dense multi-stream layouts.</li>
+                    <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> WebRTC Infrastructure &amp; Media Networking: Designed a WebRTC connection-reuse architecture with automatic failure handling for the proctor monitoring interface, reusing existing peer connections across tile and detail views to cut renegotiation, signaling and ICE overhead. Production video freeze/drop faults fell from 70% to near 0% under high concurrency.</li>
                     <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> Distributed State &amp; Scalability: Designed a Redis/Valkey caching layer for the real-time session lifecycle (ONGOING ➔ PAUSED ➔ RECONNECT), fixing socket-routing and state-synchronization failures across multi-instance Socket.IO signaling, investigated on deployments of up to ~80 servers.</li>
                     <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> Real-Time Video Processing: Built a server-side pipeline that processes iPhone WebRTC streams with FFmpeg and uploads the processed recordings to AWS S3.</li>
                     <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> High-Scale Concurrency Testing: Built a load-testing harness with wrtc and Socket.IO that simulates 20,000+ concurrent candidate sessions without launching real browsers, plus Playwright flows for ~500 concurrent proctors, and used it to find and fix distributed socket-routing failures under peak load.</li>
                     <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> Telemetry Batch Optimization: Refactored a telemetry flow from sequential database operations into batched queries, cutting endpoint latency by 93% (from 30s to under 2s) and moving background processing onto AWS SQS queues.</li>
                     <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> Browser-Side AI: Worked with the ML team to run MediaPipe and face-api.js inference in Web Workers, with a server-side fallback for clients such as iOS where in-browser processing was unreliable.</li>
+                    <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> Video Playback: Built browser-side playback for recorded sessions with custom controls, streaming metrics and timeline timestamp scrubbing.</li>
+                    <li class="flex items-start gap-2"><span class="text-blue-500 mt-1">▪</span> Mentorship: Mentor 3 junior developers through code reviews and design discussions on asynchronous code and real-time transport.</li>
                 </ul>
             </div>
 
